@@ -96,7 +96,7 @@ I enjoy transforming ideas into practical projects by combining hardware, softwa
 - 🥇 First Prize – RISE FUSION 2026.
 - 🏆 Recognition – UDGHOSH, Chalapathi Institute.
 - 🏆 Recognition – VESHANA, Sasi Institute.
-- 💰 Received ₹21,000 in project prize money.
+- 💰 Received ₹41,000 in project prize money.
 
 ---
 
