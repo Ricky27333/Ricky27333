@@ -94,8 +94,8 @@ I enjoy transforming ideas into practical projects by combining hardware, softwa
 
 - 🥉 Third Prize – QIS Project Theme Expo.
 - 🥇 First Prize – RISE FUSION 2026.
-- 🏆 Recognition – UDGHOSH, Chalapathi Institute.
-- 🏆 Recognition – VESHANA, Sasi Institute.
+- 🏆 First Prize – UDGHOSH, Chalapathi Institute.
+- 🏆First Prize – VESHANA, Sasi Institute.
 - 💰 Received ₹41,000 in project prize money.
 
 ---
