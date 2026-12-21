@@ -121,8 +121,8 @@ To become a skilled engineer and developer capable of designing, developing, and
 ## 🤝 Connect With Me
 
 - GitHub: [Your GitHub Profile](https://github.com/)
-- LinkedIn: [Add Your LinkedIn Profile](https://linkedin.com/)
-- Email: Add your professional email
+- LinkedIn:https://www.linkedin.com/in/sumiyon-konduri/
+- Email: sumiyonukonduri@gmail.com 
 
 ---
 
